@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Isabella Adams - Professional Resume</title>
+    <meta name="description" content="Professional resume of Isabella Adams, Education Leader and Curriculum Developer">
+     <style>
+    @page {
+      size: A4;
+      margin: 15mm;
+    }
+    
+    @media print {
+      body {
+        background: white;
+        margin: 0;
+        padding: 0;
+        -webkit-print-color-adjust: exact;
+        color-adjust: exact;
+      }
+      
+      article {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+      
+      /* Prevent unwanted breaks */
+      section, .job-entry, .education-entry {
+        page-break-inside: avoid;
+      }
+      
+      /* Ensure full content visibility */
+      html, body {
+        height: 100%;
+      }
+      
+      /* Force visible backgrounds */
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+  </style>
+    <link href="./src/output.css" rel="stylesheet" />
+
+  </head>
+  <body class="font-normal mt-7 print:mt-0">
+   <article class="w-full max-w-[280mm] min-h-[297mm] mx-auto p-[15mm] bg-white rounded-lg shadow-lg print:shadow-none print:rounded-none print:p-0">
+      <!-- Header Section -->
+      <header class="w-[100%] flex justify-between mb-3 print:mb-2">
+        <div class="flex flex-col gap-1">
+          <h1 class="text-[#264590] text-4xl rubik-font"  data-resume-field="full-name">Isabella Adams</h1>
+          <p class="text-[#6eb9f4] text-xl">
+            <span data-resume-field="title-1">Education Leader |</span>
+            <span data-resume-field="title-2">Curriculum Development |</span>
+            <span data-resume-field="title-3">Innovative Thinking</span>
+          </p>
+          <address class="flex gap-3 not-italic">
+            <div class="flex items-center gap-1"  data-resume-field="phone">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="0.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-phone-icon lucide-phone"
+                aria-hidden="true"
+              >
+                <path
+                  d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"
+                />
+              </svg>
+              <span>123456789</span>
+            </div>
+            <div class="flex items-center gap-1"  data-resume-field="email">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="0.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-mail-icon lucide-mail"
+                aria-hidden="true"
+              >
+                <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+              </svg>
+              <span>help@gmail.com</span>
+            </div>
+            <div class="flex items-center gap-1"  data-resume-field="linkedin">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="0.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-link-icon lucide-link"
+                aria-hidden="true"
+              >
+                <path
+                  d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"
+                />
+                <path
+                  d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
+                />
+              </svg>
+              <span>Linkedin.com</span>
+            </div>
+            <div class="flex items-center gap-1" data-resume-field="address">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#000000"
+                stroke-width="0.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-map-pin-icon lucide-map-pin"
+                aria-hidden="true"
+              >
+                <path
+                  d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+                />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Los Angeles, California</span>
+            </div>
+          </address>
+        </div>
+        <figure>
+          <img class="rounded-full size-32 mr-15 mt-5" src="./sample.jpg" alt="Isabella Adams profile photo" data-resume-field="profile-image"/>
+        </figure>
+      </header>
+
+      <div class="flex gap-7 mt-5 print:mt-3 print:gap-5">
+        <!-- Left Column -->
+        <section class="w-1/2 text-gray-600 text-base leading-relaxed print:text-[15px]">
+          <!-- Experience Section -->
+          <section>
+            <h2 class="uppercase text-sm text-gray-500 tracking-wide mt-4 mb-2">Experience</h2>
+            
+            <article class="mb-6" data-resume-section="experience">
+              <h3 class="text-[#002b7f] text-2xl"  data-resume-field="job-title" >Senior Curriculum Coordinator</h3>
+              <p class="text-[#6eb9f4]" data-resume-field="company">Los Angeles Unified School district</p>
+             <p class="text-sm">
+      <span data-resume-field="start-date">01/2019</span> - 
+      <span data-resume-field="end-date">Present</span> 
+      <span data-resume-field="location">Los Angeles, CA</span>
+    </p>
+
+              <ul class="list-disc list-inside flex flex-col gap-1" data-resume-field="bullet-points">
+                <li data-resume-field="bullet-1">
+                  Spearheaded the redesign of the district's STEM curriculum,
+                  increasing student engagement by 25% through integrated
+                  project-based learning initiatives.
+                </li>
+                <li data-resume-field="bullet-2">
+                  Managed the evaluation and implementation of new teaching
+                  software across 50+ schools, affecting over 30,000 students,
+                  resulting in a 15% uptick in standardized test scores.
+                </li>
+                <li>
+                  Led a team of 20 educators to develop an inclusive education
+                  program that accommodated the diverse learning needs of students
+                  district-wide.
+                </li>
+                <li>
+                  Coordinated with technology vendors to roll out digital learning
+                  tools and resources, which were utilized by over 1,200 teachers
+                  district-wide
+                </li>
+                <li>
+                  Implemented comprehensive training programs for teachers,
+                  enhancing their skills in data-driven instruction.
+                </li>
+                <li>
+                  Conducted in-depth analysis of curriculum effectiveness,
+                  presenting findings to senior administrators that directly
+                  influenced the allocation of a $2M annual budget.
+                </li>
+              </ul>
+            </article>
+
+            <article class="my-3">
+              <h3 class="text-[#002b7f] text-2xl">Advanced Placement Coordinator</h3>
+              <p class="text-[#6eb9f4]">Green Dot Public Schools</p>
+              <p class="text-sm">08/2015 - 12/2018 <span>Los Angeles, CA</span></p>
+
+              <ul class="list-disc list-inside flex flex-col gap-1">
+                <li>
+                  Increased Advanced Placement (AP) exam pass rates by 20% through
+                  strategic teacher mentorship and resource allocation.
+                </li>
+                <li>
+                  Collaborated in the recruitment and training of 15 new AP
+                  teachers, enhancing the breadth of subjects offered by the
+                  school.
+                </li>
+                <li>
+                  Developed and oversaw the annual AP audit, ensuring compliance
+                  with College Board standards and sustaining the school's
+                  accreditation.
+                </li>
+                <li>
+                  Streamlined communication between department heads, resulting in
+                  a 30% increase in cross-department project collaboration.
+                </li>
+                <li>
+                  Facilitated workshops on the integration of technology in AP
+                  curriculum, reaching over 100 educators and supporting
+                  differentiated learning.
+                </li>
+              </ul>
+            </article>
+
+            <article class="my-3">
+              <h3 class="text-[#002b7f] text-2xl">Science Department Chair</h3>
+              <p class="text-[#6eb9f4]">Alliance College-Ready Public Schools</p>
+              <p class="text-sm">09/2011 - 07/2015 <span>Los Angeles, CA</span></p>
+
+              <ul class="list-disc list-inside flex flex-col gap-1">
+                <li>
+                  Revised the science department's assessment strategy to include
+                  formative assessments, achieving a 22% improvement in student
+                  performance.
+                </li>
+                <li>
+                  Secured a $50,000 grant for laboratory upgrades, directly
+                  enhancing learning environments for over 800 students.
+                </li>
+                <li>
+                  Initiated a partnership with a local tech company to provide
+                  real-world STEM experiences for students.
+                </li>
+              </ul>
+            </article>
+          </section>
+
+          <!-- Education Section -->
+          <section class="my-3">
+            <h2 class="uppercase text-sm text-[#111111] tracking-wide mt-4 mb-2">Education</h2>
+            <h3 class="text-[#002b7f] text-2xl">Bachelor of Science in Biology</h3>
+            <p class="text-[#6eb9f4]">University of California</p>
+            <p class="text-sm">09/2011 - 07/2015 <span>Los Angeles, CA</span></p>
+          </section>
+
+          <!-- Skills Section -->
+          <section class="my-3 text-nowrap mb-6">
+            <h2 class="uppercase text-sm text-gray-500 tracking-wide mt-4 mb-2">Skills</h2>
+            <div class="grid grid-cols-2 gap-10">
+              <div class="text-[#002b7f] w-fit font-extrabold text-lg text-nowrap border-b-2 pb-1 pl-2 pr-2 border-[#a9acad]">
+                Curriculum Development
+              </div>
+              <div class="text-[#002b7f] w-fit font-extrabold text-lg text-nowrap border-b-2 pb-1 pl-2 pr-2 border-[#a9acad]">
+                Educational Leadership
+              </div>
+              <div class="text-[#002b7f] w-fit font-extrabold text-lg text-nowrap border-b-2 pb-1 pl-2 pr-2 border-[#a9acad]">
+                Project Based Learning
+              </div>
+              <div class="text-[#002b7f] w-fit font-extrabold text-lg text-nowrap border-b-2 pb-1 pl-2 pr-2 border-[#a9acad]">
+                Standardized text
+              </div>
+              <div class="text-[#002b7f] w-fit font-extrabold text-lg text-nowrap border-b-2 pb-1 pl-2 pr-2 border-[#a9acad]">
+                Stakeholder management
+              </div>
+              <div class="text-[#002b7f] w-fit font-extrabold text-lg text-nowrap border-b-2 pb-1 pl-2 pr-2 border-[#a9acad]">
+                Teacher Training
+              </div>
+            </div>
+          </section>
+
+          <!-- Languages Section -->
+          <section>
+            <h2 class="uppercase text-sm tracking-wide mb-1">Languages</h2>
+            <div class="flex gap-2 items-center p-2">
+              <span class="text-[#002b7f] font-semibold tracking-wide">English</span>
+              <div class="h-5 w-1/2 flex gap-4 bg-[#e3e4e6] shadow-lg rounded-full transition-all duration-300">
+                <div class="w-full h-full bg-blue-400 rounded-full" style="width: 70%"></div>
+              </div>
+
+              <span class="text-[#002b7f] font-semibold">Spanish</span>
+              <div class="h-5 ml-5 w-1/2 flex gap-4 bg-[#e3e4e6] shadow-lg rounded-full transition-all duration-300">
+                <div class="w-full h-full bg-blue-400 rounded-full" style="width: 50%"></div>
+              </div>
+            </div>
+          </section>
+        </section>
+
+        <!-- Right Column -->
+        <section class="w-1/2 text-gray-600 text-base leading-relaxed print:text-[15px]">
+          <!-- Summary Section -->
+          <section>
+            <h2 class="uppercase text-sm text-gray-500 tracking-wide mt-4 mb-2">Summary</h2>
+            <p class="text-gray-600 text-base leading-relaxed">
+              Passionate educator with over three years of successful teaching and
+              leadership experience, holding a Master's degree in Education,
+              specializing in curriculum development and content-specific
+              pedagogy. Strong track record of fostering student success and
+              enhancing academic programs.
+            </p>
+          </section>
+
+          <!-- Key Achievements Section -->
+          <section>
+            <h2 class="uppercase text-sm text-gray-500 tracking-wide mt-4 mb-2">Key achievements</h2>
+            
+            <article>
+              <h3 class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="20"
+                  width="20"
+                  viewBox="0 0 640 640"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="#4682B4"
+                    d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"
+                  />
+                </svg>
+                <span class="text-blue-900 tracking-wide font-normal">AP program expansion</span>
+              </h3>
+              <p>
+                Led the expansion of the AP program to include 5 new subjects,
+                directly contributing to a 20% improvement in college readiness
+                scores.
+              </p>
+            </article>
+
+            <article>
+              <h3 class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="20"
+                  width="20"
+                  viewBox="0 0 640 640"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="#4682B4"
+                    d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"
+                  />
+                </svg>
+                <span class="text-blue-900 tracking-wide font-normal">STEM curriculum innovator</span>
+              </h3>
+              <p>
+                Pioneered a district-wide STEM initiative that garnered a $75,000
+                innovation grant and was replicated in five neighboring school
+                districts.
+              </p>
+            </article>
+
+            <article>
+              <h3 class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="20"
+                  width="20"
+                  viewBox="0 0 640 640"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="#4682B4"
+                    d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"
+                  />
+                </svg>
+                <span class="text-blue-900 tracking-wide font-normal">Inclusive Education Advocate</span>
+              </h3>
+              <p>
+                Designed and implemented a district-level inclusive education
+                strategy that resulted in recognition from the National
+                Association for Special Education Teachers
+              </p>
+            </article>
+
+            <article>
+              <h3 class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="20"
+                  width="20"
+                  viewBox="0 0 640 640"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="#4682B4"
+                    d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"
+                  />
+                </svg>
+                <span class="text-blue-900 tracking-wide font-normal">Grant Acquisition for Science Department</span>
+              </h3>
+              <p>
+                Secured multiple grants totaling $100,000 for departmental
+                enhancements, including lab equipment and professional development
+                resources.
+              </p>
+            </article>
+          </section>
+
+          <!-- Courses Section -->
+          <section>
+            <h2 class="uppercase text-sm text-gray-500 tracking-wide mt-4 mb-2">Courses</h2>
+            
+            <article>
+              <h3 class="text-blue-900 tracking-wide font-normal">Leadership in Educational Organisation</h3>
+              <p>
+                An advanced course by the Harvard Graduate School of Education
+                focusing on strategic decision-making in educational leadership.
+              </p>
+            </article>
+
+            <article>
+              <h3 class="text-blue-900 tracking-wide font-normal">Digital Tools for Classroom Engagement</h3>
+              <p>
+                Professional certification from the International Society for
+                Technology in Education, emphasizing the integration of digital
+                tools in curriculum.
+              </p>
+            </article>
+          </section>
+
+          <!-- Passions Section -->
+          <section>
+            <h2 class="uppercase text-sm text-gray-500 tracking-wide mt-4 mb-2">Passions</h2>
+            
+            <article>
+              <h3 class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="20"
+                  width="20"
+                  viewBox="0 0 640 640"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="#4682B4"
+                    d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"
+                  />
+                </svg>
+                <span class="text-blue-900 tracking-wide font-normal">Advancements in Educational Technology</span>
+              </h3>
+              <p>
+                Keen interest in leveraging technology to enhance learning
+                experiences and educational outcomes for students of all
+                backgrounds.
+              </p>
+            </article>
+
+            <article>
+              <h3 class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="20"
+                  width="20"
+                  viewBox="0 0 640 640"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="#4682B4"
+                    d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"
+                  />
+                </svg>
+                <span class="text-blue-900 tracking-wide font-normal">Volunteer STEM Tutoring</span>
+              </h3>
+              <p>
+                Dedicated volunteer for community-based STEM tutoring programs,
+                aiming to inspire and support underrepresented students in science
+                and technology.
+              </p>
+            </article>
+
+            <article>
+              <h3 class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="20"
+                  width="20"
+                  viewBox="0 0 640 640"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="#4682B4"
+                    d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"
+                  />
+                </svg>
+                <span class="text-blue-900 tracking-wide font-normal">Continuous Professional Development</span>
+              </h3>
+              <p>
+                Committed to lifelong learning and regularly attending seminars
+                and workshops focused on curriculum development and instructional
+                leadership.
+              </p>
+            </article>
+          </section>
+        </section>
+      </div>
+    </article>
+  </body>
+</html>
